@@ -39,6 +39,7 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
       pyserial
       pyusb
       pillow
+      appdirs
     ]
     ++ [
       # Binaries need to be in the path so this is in propagatedBuildInputs
